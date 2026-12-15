@@ -5,15 +5,37 @@
 | Parameter | Details |
 |---|---|
 | Technology | 28 nm |
-| Target frequency (provided project detail) | 435 MHz |
-| Design size (provided project detail) | ~52K standard-cell instances |
+| Reported target frequency | 435 MHz |
+| Design scale | ~52K standard-cell instances |
 | Macros | 40 |
 | Tool | Synopsys IC Compiler II (ICC2) |
-| Context | VLSI Physical Design training project |
+| Context | VLSI Guru training project |
 
-These figures describe the training project; they are not independent production-signoff claims.
+These are training-project details, not independently verified production-signoff claims.
 
-## ASIC Physical Design Flow
+## Project visual gallery
+
+The following original SVGs are engineering concept illustrations based on the documented ASIC flow. They are not screenshots exported from ICC2.
+
+### Floorplan and macro planning
+![Floorplan architecture](diagrams/floorplan.svg)
+
+### Power planning / PDN
+![Power planning concept](diagrams/power-planning.svg)
+
+### Standard-cell placement
+![Placement concept](diagrams/placement.svg)
+
+### Clock Tree Synthesis
+![CTS concept](diagrams/cts.svg)
+
+### Routing
+![Routing concept](diagrams/routing.svg)
+
+### Static Timing Analysis
+![STA concept](diagrams/sta.svg)
+
+## ASIC implementation flow
 
 ```mermaid
 flowchart TD
@@ -30,13 +52,13 @@ flowchart TD
  K --> L[GDSII Generation]
 ```
 
-## Stage-by-stage explanation
+## Stage-by-stage technical explanation
 
 ### 1. Floorplanning
 Define die/core dimensions and placement regions. Arrange macros, I/O and blockages while considering connectivity, pin access, routing channels and whitespace. Review utilization and early congestion risk.
 
 ### 2. Power planning
-Create the power-delivery network using the applicable power intent and technology rules. Review power connectivity, rings/straps/rails, vias, IR drop and electromigration (EM). Limits must come from the applicable technology and signoff methodology.
+Create the power-delivery network using applicable power intent and technology rules. Review power connectivity, rings/straps/rails, vias, IR drop and electromigration (EM). Limits must come from the applicable technology and signoff methodology.
 
 ### 3. Placement
 Place and legalize standard cells. Optimize timing, area and congestion. Review density, high-fanout nets, transition, capacitance and placement legality.
@@ -53,8 +75,8 @@ Analyze setup and hold paths under the correct modes, corners and constraints. S
 ### 7. GDSII
 GDSII is a layout database handoff format. Generating it does not, by itself, prove all signoff checks passed.
 
-## Constraints covered
-Training topics included clock definitions, input/output delays, input transitions, false paths and multicycle paths. Validate all constraints against the design specification; incorrect exceptions can hide real timing failures.
+## Constraints covered in training
+Topics include clock definitions, input/output delays, input transitions, false paths and multicycle paths. Validate all constraints against the design specification; incorrect exceptions can hide real timing failures.
 
 ## Illustrative timing example (not an actual ORCA_TOP report)
 
@@ -75,10 +97,10 @@ Negative setup slack means data arrives later than required in this example. Ins
 6. Setup and hold slack interpretation.
 7. Why GDSII generation is not equivalent to signoff.
 
-## Supporting material
+## Supporting files
 - [Flow diagram](flow_diagram.md)
 - [Report analysis guide](report_analysis.md)
 - [ICC2 Tcl examples](icc2_tcl_examples.tcl)
 
-## Confidentiality
-This documents a training project, not a production tape-out. Do not upload proprietary PDK files, technology files, libraries, licensed EDA databases, institute netlists or confidential reports. Share only material you are authorized to publish.
+## Confidentiality and accuracy
+This documents a training project, not a production tape-out. Do not upload proprietary PDK files, technology files, libraries, licensed EDA databases, institute netlists or confidential reports. Share only material you are authorized to publish. The diagrams are conceptual illustrations; replace them with genuine, permission-cleared EDA screenshots when available.
