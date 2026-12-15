@@ -59,7 +59,11 @@ See [CHIPTOP project notes](CHIPTOP_45nm_Innovus/README.md).
 
 ## ASIC Physical Design Flow
 
+![ASIC Physical Design Flow](assets/asic-physical-design-flow.svg)
+
 `RTL Design → Logic Synthesis → Floorplanning → Power Planning → Placement → CTS → Routing → Signoff`
+
+The flow graphic is an original conceptual portfolio illustration. It is not an ICC2/Innovus screenshot or evidence of production signoff.
 
 ## Repository Guide
 
