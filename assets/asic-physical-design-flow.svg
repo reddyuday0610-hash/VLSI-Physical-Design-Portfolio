@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fbff"/><stop offset="1" stop-color="#e8f1fb"/></linearGradient>
+  <linearGradient id="navy" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#123b68"/><stop offset="1" stop-color="#087f9b"/></linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#17324d" flood-opacity=".12"/></filter>
+  <style>
+    .h{font:700 34px Arial,sans-serif;fill:#fff}.sub{font:italic 18px Arial,sans-serif;fill:#dceafa}
+    .stage{font:700 19px Arial,sans-serif;fill:#fff}.body{font:16px Arial,sans-serif;fill:#18324d}
+    .small{font:14px Arial,sans-serif;fill:#31516f}.label{font:700 15px Arial,sans-serif;fill:#173a5e}
+    .card{fill:#fff;stroke:#b8cde1;stroke-width:1.5;rx:13;filter:url(#shadow)}
+    .line{stroke:#3477a5;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<rect x="28" y="24" width="1544" height="112" rx="20" fill="url(#navy)"/>
+<text x="800" y="72" text-anchor="middle" class="h" font-size="38">ASIC PHYSICAL DESIGN FLOW</text>
+<text x="800" y="108" text-anchor="middle" class="sub">From synthesized RTL netlist and constraints to GDSII</text>
+<g transform="translate(25,175)">
+  <g>
+    <rect class="card" width="175" height="360"/>
+    <rect width="175" height="66" rx="13" fill="#174b7a"/>
+    <text x="87" y="40" text-anchor="middle" class="stage">Design Inputs</text>
+    <text x="18" y="105" class="body"><tspan x="18">• Netlist</tspan><tspan x="18" dy="31">• SDC constraints</tspan><tspan x="18" dy="31">• Timing libraries</tspan><tspan x="18" dy="31">• LEF / technology</tspan><tspan x="18" dy="31">• UPF / CPF</tspan></text>
+    <path class="line" d="M25 250h125 M25 267h95 M25 284h115"/>
+    <text x="87" y="330" text-anchor="middle" class="label">Import &amp; checks</text>
+  </g>
+  <path class="line" d="M181 180h25m-8 -8 8 8-8 8"/>
+  <g transform="translate(215,0)">
+    <rect class="card" width="175" height="360"/>
+    <rect width="175" height="66" rx="13" fill="#087f91"/>
+    <text x="87" y="40" text-anchor="middle" class="stage">Floorplanning</text>
+    <text x="18" y="105" class="body"><tspan x="18">• Die / core</tspan><tspan x="18" dy="31">• Macro placement</tspan><tspan x="18" dy="31">• I/O planning</tspan><tspan x="18" dy="31">• Utilization</tspan><tspan x="18" dy="31">• Rows &amp; blockages</tspan></text>
+    <rect x="24" y="255" width="127" height="65" rx="5" fill="#eaf4fb" stroke="#3b82a9" stroke-width="2"/>
+    <rect x="42" y="270" width="35" height="22" fill="#f5c66a" stroke="#8a6424"/><rect x="95" y="270" width="38" height="22" fill="#f5c66a" stroke="#8a6424"/>
+    <rect x="42" y="300" width="91" height="10" fill="#9bd7c2"/>
+    <text x="87" y="345" text-anchor="middle" class="small">Core / macros / pins</text>
+  </g>
+  <path class="line" d="M396 180h25m-8 -8 8 8-8 8"/>
+  <g transform="translate(430,0)">
+    <rect class="card" width="175" height="360"/>
+    <rect width="175" height="66" rx="13" fill="#174b7a"/>
+    <text x="87" y="40" text-anchor="middle" class="stage">Power Planning</text>
+    <text x="18" y="105" class="body"><tspan x="18">• Power rings</tspan><tspan x="18" dy="31">• Straps / rails</tspan><tspan x="18" dy="31">• VDD / VSS</tspan><tspan x="18" dy="31">• Connectivity</tspan><tspan x="18" dy="31">• Early IR review</tspan></text>
+    <path d="M25 255h125 M25 275h125 M25 295h125 M55 240v78 M95 240v78 M135 240v78" stroke="#d65b4a" stroke-width="5" fill="none"/>
+    <text x="87" y="345" text-anchor="middle" class="small">Power grid concept</text>
+  </g>
+  <path class="line" d="M611 180h25m-8 -8 8 8-8 8"/>
+  <g transform="translate(645,0)">
+    <rect class="card" width="175" height="360"/>
+    <rect width="175" height="66" rx="13" fill="#087f91"/>
+    <text x="87" y="40" text-anchor="middle" class="stage">Placement</text>
+    <text x="18" y="105" class="body"><tspan x="18">• Global placement</tspan><tspan x="18" dy="31">• Legalization</tspan><tspan x="18" dy="31">• Detailed placement</tspan><tspan x="18" dy="31">• Optimization</tspan><tspan x="18" dy="31">• Congestion review</tspan></text>
+    <g fill="#5aa5d6" stroke="#174b7a" stroke-width="1">
+      <rect x="22" y="245" width="12" height="10" rx="2"/><rect x="41" y="245" width="12" height="10" rx="2"/><rect x="60" y="245" width="12" height="10" rx="2"/><rect x="79" y="245" width="12" height="10" rx="2"/><rect x="98" y="245" width="12" height="10" rx="2"/><rect x="117" y="245" width="12" height="10" rx="2"/><rect x="136" y="245" width="12" height="10" rx="2"/><rect x="22" y="260" width="12" height="10" rx="2"/><rect x="41" y="260" width="12" height="10" rx="2"/><rect x="60" y="260" width="12" height="10" rx="2"/><rect x="79" y="260" width="12" height="10" rx="2"/><rect x="98" y="260" width="12" height="10" rx="2"/><rect x="117" y="260" width="12" height="10" rx="2"/><rect x="136" y="260" width="12" height="10" rx="2"/><rect x="22" y="275" width="12" height="10" rx="2"/><rect x="41" y="275" width="12" height="10" rx="2"/><rect x="60" y="275" width="12" height="10" rx="2"/><rect x="79" y="275" width="12" height="10" rx="2"/><rect x="98" y="275" width="12" height="10" rx="2"/><rect x="117" y="275" width="12" height="10" rx="2"/><rect x="136" y="275" width="12" height="10" rx="2"/><rect x="22" y="290" width="12" height="10" rx="2"/><rect x="41" y="290" width="12" height="10" rx="2"/><rect x="60" y="290" width="12" height="10" rx="2"/><rect x="79" y="290" width="12" height="10" rx="2"/><rect x="98" y="290" width="12" height="10" rx="2"/><rect x="117" y="290" width="12" height="10" rx="2"/><rect x="136" y="290" width="12" height="10" rx="2"/><rect x="22" y="305" width="12" height="10" rx="2"/><rect x="41" y="305" width="12" height="10" rx="2"/><rect x="60" y="305" width="12" height="10" rx="2"/><rect x="79" y="305" width="12" height="10" rx="2"/><rect x="98" y="305" width="12" height="10" rx="2"/><rect x="117" y="305" width="12" height="10" rx="2"/><rect x="136" y="305" width="12" height="10" rx="2"/>
+    </g>
+    <text x="87" y="345" text-anchor="middle" class="small">Standard-cell rows</text>
+  </g>
+  <path class="line" d="M826 180h25m-8 -8 8 8-8 8"/>
+  <g transform="translate(860,0)">
+    <rect class="card" width="175" height="360"/>
+    <rect width="175" height="66" rx="13" fill="#174b7a"/>
+    <text x="87" y="30" text-anchor="middle" class="stage"><tspan x="87">Clock Tree</tspan><tspan x="87" dy="23">Synthesis</tspan></text>
+    <text x="18" y="105" class="body"><tspan x="18">• Clock source</tspan><tspan x="18" dy="31">• Buffer insertion</tspan><tspan x="18" dy="31">• Clock sinks</tspan><tspan x="18" dy="31">• Skew / latency</tspan><tspan x="18" dy="31">• Clock checks</tspan></text>
+    <g class="line"><path d="M87 250v24 M87 274H45v23 M87 274h42v23 M45 297v22 M129 297v22"/></g>
+    <g fill="#3c91c2"><rect x="78" y="240" width="18" height="18" rx="4"/><rect x="36" y="289" width="18" height="18" rx="4"/><rect x="120" y="289" width="18" height="18" rx="4"/></g>
+    <text x="87" y="345" text-anchor="middle" class="small">Balanced clock network</text>
+  </g>
+  <path class="line" d="M1041 180h25m-8 -8 8 8-8 8"/>
+  <g transform="translate(1075,0)">
+    <rect class="card" width="175" height="360"/>
+    <rect width="175" height="66" rx="13" fill="#087f91"/>
+    <text x="87" y="40" text-anchor="middle" class="stage">Routing</text>
+    <text x="18" y="105" class="body"><tspan x="18">• Global routing</tspan><tspan x="18" dy="31">• Detailed routing</tspan><tspan x="18" dy="31">• Metal interconnect</tspan><tspan x="18" dy="31">• Via connectivity</tspan><tspan x="18" dy="31">• DRC repair</tspan></text>
+    <g stroke-width="5" fill="none"><path d="M20 255h135 M20 275h135 M20 295h135" stroke="#df9a37"/><path d="M45 240v80 M85 240v80 M125 240v80" stroke="#4d9bc5"/></g>
+    <text x="87" y="345" text-anchor="middle" class="small">Metal routing layers</text>
+  </g>
+  <path class="line" d="M1256 180h25m-8 -8 8 8-8 8"/>
+  <g transform="translate(1290,0)">
+    <rect class="card" width="175" height="360"/>
+    <rect width="175" height="66" rx="13" fill="#174b7a"/>
+    <text x="87" y="30" text-anchor="middle" class="stage"><tspan x="87">Signoff</tspan><tspan x="87" dy="23">Checks</tspan></text>
+    <text x="18" y="105" class="body"><tspan x="18">• STA setup / hold</tspan><tspan x="18" dy="31">• DRC / LVS</tspan><tspan x="18" dy="31">• SI / crosstalk</tspan><tspan x="18" dy="31">• IR drop / EM</tspan><tspan x="18" dy="31">• Final review</tspan></text>
+    <g fill="none" stroke="#16845b" stroke-width="4"><path d="M28 255l8 8 15 -18 M28 285l8 8 15 -18 M28 315l8 8 15 -18"/></g>
+    <text x="98" y="270" class="small">Reports</text><text x="98" y="300" class="small">Checks</text>
+    <text x="87" y="345" text-anchor="middle" class="small">Evidence-based closure</text>
+  </g>
+  <path class="line" d="M1466 180h25m-8 -8 8 8-8 8"/>
+  <g transform="translate(1500,0)">
+    <rect x="0" y="0" width="75" height="360" rx="13" fill="#e5f4f2" stroke="#6daea4" stroke-width="1.5"/>
+    <rect width="75" height="66" rx="13" fill="#0a7b70"/>
+    <text x="37" y="40" text-anchor="middle" class="stage">GDSII</text>
+    <rect x="14" y="250" width="47" height="70" rx="4" fill="#173a5e"/>
+    <g stroke="#173a5e" stroke-width="3"><path d="M18 240v-9 M18 320v9"/><path d="M26 240v-9 M26 320v9"/><path d="M34 240v-9 M34 320v9"/><path d="M42 240v-9 M42 320v9"/><path d="M50 240v-9 M50 320v9"/><path d="M58 240v-9 M58 320v9"/></g>
+    <rect x="20" y="260" width="35" height="50" fill="#64b5a8"/>
+    <text x="37" y="345" text-anchor="middle" class="small">Layout</text>
+  </g>
+</g>
+<rect x="25" y="585" width="1550" height="205" rx="18" fill="#fff" stroke="#c1d4e6" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="60" y="635" font-family="Arial" font-size="24" font-weight="700" fill="#173a5e">What the flow is optimizing</text>
+<g font-family="Arial" fill="#244866" text-anchor="middle">
+  <g transform="translate(190,680)"><circle r="34" fill="#e5f0fa"/><path d="M-14 0h28 M0 -14v28" stroke="#2876a5" stroke-width="5"/><text y="65" font-size="17" font-weight="700">PPA</text><text y="88" font-size="14">Power • Performance • Area</text></g>
+  <g transform="translate(495,680)"><circle r="34" fill="#e5f0fa"/><path d="M-17 8h34 M-12 -7h24" stroke="#2876a5" stroke-width="5"/><text y="65" font-size="17" font-weight="700">Timing</text><text y="88" font-size="14">Setup / hold closure</text></g>
+  <g transform="translate(800,680)"><circle r="34" fill="#e5f0fa"/><path d="M0 -20v40 M-20 0h40" stroke="#2876a5" stroke-width="5"/><text y="65" font-size="17" font-weight="700">Physical quality</text><text y="88" font-size="14">Congestion • DRC • connectivity</text></g>
+  <g transform="translate(1105,680)"><circle r="34" fill="#e5f0fa"/><path d="M-15 0l10 10 21 -23" stroke="#16845b" stroke-width="5" fill="none"/><text y="65" font-size="17" font-weight="700">Reliability</text><text y="88" font-size="14">IR drop • EM • signal integrity</text></g>
+  <g transform="translate(1410,680)"><circle r="34" fill="#e5f0fa"/><path d="M-18 15h36 M-13 5l10 -10 8 7 12 -17" stroke="#2876a5" stroke-width="4" fill="none"/><text y="65" font-size="17" font-weight="700">Deliverable</text><text y="88" font-size="14">Verified layout database / GDSII</text></g>
+</g>
+<text x="800" y="850" text-anchor="middle" font-family="Arial" font-size="15" fill="#58728b">Conceptual portfolio illustration • Not an ICC2 / Innovus screenshot or a claim of project signoff</text>
+</svg>
